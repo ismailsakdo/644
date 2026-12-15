@@ -157,6 +157,8 @@ Once `RawData` is populated in your Google Sheet, follow these steps to bring it
 
 ### Data Refresh Behavior in Looker Studio
 - Looker Studio caches Google Sheets data for ~15 minutes by default.
+
+- Link: https://docs.google.com/spreadsheets/d/1pfQossXDCfPDJfw4K1PSBtLs86Fvk9E4E_YFsVQHNbk/edit?usp=sharing
 - To see the latest rows immediately after Apps Script updates `RawData`, click the **three-dot menu (`⋮`)** in the top-right of your Looker Studio report and select **Refresh data**.
 
 ---
