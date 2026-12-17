@@ -90,7 +90,7 @@ lesson05-cloud-telemetry/
 ├── .gitignore
 ├── platformio.ini
 ├── include/
-│   ├── secrets.example.h
+│   ├
 │   └── secrets.h            <- Untracked local configuration
 └── src/
     └── main.cpp
@@ -165,9 +165,9 @@ lib_deps =
 
 ```
 
-### 2.2 Credential Isolation Template (`include/secrets.example.h`)
+### 2.2 Credential Isolation Template (`include/secrets.h`)
 
-Create `include/secrets.example.h` to define the network and cloud ingestion configuration schemas:
+Create `include/secrets.h` to define the network and cloud ingestion configuration schemas:
 
 ```cpp
 #pragma once
