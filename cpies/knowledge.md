@@ -43,7 +43,7 @@ Deliver a complete, end-to-end bare-metal novelty-scoring package for **M5Stack 
 ## G. PlatformIO Implementation
 
 ```ini
-[env:m5stack_sticks3_baremetal]
+[env:m5stack]
 platform = espressif32
 board = esp32-s3-devkitc-1
 framework = arduino
